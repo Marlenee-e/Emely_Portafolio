@@ -132,7 +132,7 @@ export default function Portfolio() {
         >
           <div className="flex justify-center md:w-1/2">
             <Image
-              src="/fotos/foto1.jpg"
+              src="/Fotos/foto1.jpg"
               alt="Emely López"
               width={400}
               height={400}
