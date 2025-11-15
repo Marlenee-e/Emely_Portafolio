@@ -21,21 +21,21 @@ export default function Portfolio() {
     {
       title: "Finacc",
       desc: "Sitio web que brinda educación financiera, desde cómo utilizar una tarjeta de crédito hasta cómo declarar tu renta.",
-      img: "/fotos/Finacc.png",
+      img: "/Fotos/Finacc.png",
       link: "https://finaccweb.vercel.app/",
       zoomOut: true,
     },
     {
       title: "Jambo",
       desc: "Sitio web que apoya a las personas con habilidades sin certificación a ofrecer sus servicios a quienes lo necesiten.",
-      img: "/fotos/jambo.png",
+      img: "/Fotos/jambo.png",
       link: "https://github.com/javo-zy/JamboExpo.git",
       zoomOut: true,
     },
     {
       title: "OmniMax Calculator",
       desc: "Calculadora moderna desarrollada para apoyar en proyectos de programación y mejorar habilidades como programador.",
-      img: "/fotos/omnicalc.png",
+      img: "/Fotos/omnicalc.png",
       link: "https://omnimax-calculator.vercel.app/",
       zoomOut: true,
     },
@@ -94,14 +94,14 @@ export default function Portfolio() {
           >
             <div className="col-span-1 flex flex-col gap-4">
               <Image
-                src="/fotos/foto2.jpg"
+                src="/Fotos/foto2.jpg"
                 alt="Emely López 1"
                 width={400}
                 height={400}
                 className="rounded-2xl object-cover shadow-lg"
               />
               <Image
-                src="/fotos/libros.png"
+                src="/Fotos/libros.png"
                 alt="Abogacía"
                 width={400}
                 height={400}
@@ -111,7 +111,7 @@ export default function Portfolio() {
 
             <div className="col-span-1">
               <Image
-                src="/fotos/foto1.jpg"
+                src="/Fotos/foto1.jpg"
                 alt="Emely López 2"
                 width={400}
                 height={600}
